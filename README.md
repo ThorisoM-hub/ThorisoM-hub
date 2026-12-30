@@ -81,19 +81,32 @@
   <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/Gemini_Generated_Image_7911beb1d0ef6dc4.jpeg" width="700" alt="TUT Prospectus Page 3 — Year 3 &amp; Database Modules" style="border: 1px solid #ddd; border-radius: 6px;"/>
 </p>
 
-</details>
+### 🏅 Certifications
+- **Google Cybersecurity Professional Certificate** — Coursera / Google ([Certificate Link](https://www.coursera.org/account/accomplishments/specialization/certificate/KL9AE5IXDLRB))
 
-### 📃 Certifications
 <p align="left">
   <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/KL9AE5IXDLRB">
     <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/refs/heads/main/IMG_0734.png" width="110" alt="Google Cybersecurity Certificate"/>
   </a>
-  <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/IMG_0716.png" width="110" alt="Certification In Progress"/>
+  <a href="https://www.comptia.org/certifications/network">
+    <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/IMG_0716.png" width="110" alt="CompTIA Network+ In Progress"/>
+  </a>
+  <a href="https://www.comptia.org/certifications/security">
+    <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/b7bea425-0638-46a6-a11a-45b68b150608.png" width="110" alt="CompTIA Security+ In Progress"/>
+  </a>
 </p>
 
-  </a>
-  <img src=""/>
-</p>
+- **Google Cybersecurity Certificate:** Completed
+- **CompTIA Network+ (`N10-009`):** In Progress (Target: March 2027)
+- **CompTIA Security+:** In Progress (Target: May–June 2027)
+
+### 🏋️‍♂️ Trainings & Badges
+- **Introduction to Splunk:** [View Cert](https://www.linkedin.com/in/thoriso-maditse-01ab84220/details/certifications/)
+- **Cisco Networking Basics — Cisco NetAcad:** [View Badge](https://www.credly.com/badges/ffe6691f-fe40-47e1-87f5-f40d5cbc7c82/linked_in_profile)
+- **SOC Fundamentals — LetsDefend:** [View Badge](https://app.letsdefend.io/my-rewards/detail/b944c0e5-7584-4110-9cbd-dcd10107ab02)
+- **Email Phishing Analysis — LetsDefend:** [View Badge](https://app.letsdefend.io/my-rewards/detail/d253c2bd-3742-4678-8ec6-35aa9cfbeaec)
+- **Malware Analysis Fundamentals — LetsDefend:** [View Badge](https://app.letsdefend.io/my-rewards/detail/8ddbd154deb743b0afe63298f883cf34)
+
 
 ### 🏋️‍♂️ Trainings & Badges
 - **SOC Fundamentals — LetsDefend:** [View Badge](https://app.letsdefend.io/my-rewards/detail/b944c0e5-7584-4110-9cbd-dcd10107ab02)
