@@ -45,7 +45,7 @@
 - **National Diploma in Financial Information Systems (FIS)** — Tshwane University of Technology (TUT)
 - **Languages:** English • Setswana
 
-<details>
+<details open>
 <summary><b>Relevant Coursework — TUT Prospectus (Pages 3 &amp; 5)</b></summary>
 <br>
 
@@ -63,47 +63,23 @@
 - **SFW20BT (Software Skills IIB):** Oracle PL/SQL — stored procedures, functions, and maintainable database program units.
 - **FAC31BT / MGA30AT / MGA30BT:** Financial statement analysis, Companies Act reporting, management accounting, budgeting, and cost-volume-profit analysis.
 
-<details>
-<summary>View Prospectus Page 5 Image</summary>
-<br>
-<img src="https://github.com/ThorisoM-hub/ThorisoM-hub/blob/main/Gemini_Generated_Image_c100b04249bd3e6f.jpeg" width="600" alt="TUT Prospectus Page 5"/>
-</details>
-
-<details>
-<summary>View Prospectus Page 3 Image (Upload <code>tut-fis-page3.png</code>)</summary>
-<br>
-<img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/tut-fis-page3.png" width="600" alt="TUT Prospectus Page 3"/>
-</details>
-</details>
-
-## 🎓 Education
-- **National Diploma in Financial Information Systems (FIS)** — Tshwane University of Technology (TUT)
-- **Languages:** English • Setswana
-
-<details>
-<summary><b>Relevant Coursework — TUT Prospectus (Page 5)</b></summary>
 <br>
 
-- **FIS11AT (Financial Information Systems IA):** Computer hardware, peripherals, applications, system software, and data communication.
-- **FIS11BT (Financial Information Systems IB):** System development, data management, MIS, ethics, privacy/security, and binary logic.
-- **FIS21AT (Financial Information Systems IIA):** Systems analysis, IT project planning, documentation, and modeling.
-- **FIS21BT (Financial Information Systems IIB):** Systems design, implementation, support, security phases, and programming integration.
-- **SFW10AT & SFW10BT (Software Skills IA/IB):** Programming logic, testing/debugging, file handling, algorithms, and UI design.
+### 📄 Official Coursework Documents (TUT Prospectus)
 
-<img src="" width="600" alt="Relevant Coursework — TUT Prospectus Page 5"/>
-</details>
-## 🎓 Education, Certifications & Trainings
-
-- **National Diploma in Financial Information Systems (FIS)** — Tshwane University of Technology (TUT)
-- **Languages:** English • Setswana
-
-### 📃 Certifications
-<p align="left">
-  <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/KL9AE5IXDLRB">
-    <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/refs/heads/main/IMG_0734.png" width="110" alt="Google Cybersecurity Certificate"/>
-  </a>
-  <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/IMG_0716.png" width="110" alt="Certification In Progress"/>
+<p align="center">
+  <strong>Page 5 — Years 1 &amp; 2 Curriculum</strong><br>
+  <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/Gemini_Generated_Image_c100b04249bd3e6f.jpeg" width="700" alt="TUT Prospectus Page 5 — Years 1 &amp; 2 Curriculum" style="border: 1px solid #ddd; border-radius: 6px; margin-bottom: 20px;"/>
 </p>
+
+<p align="center">
+  <strong>Page 3 — Year 3 &amp; Database Modules</strong><br>
+  <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/Gemini_Generated_Image_7911beb1d0ef6dc4.jpeg" width="700" alt="TUT Prospectus Page 3 — Year 3 &amp; Database Modules" style="border: 1px solid #ddd; border-radius: 6px;"/>
+</p>
+
+</details>
+
+
 
 ### 🏋️‍♂️ Trainings & Badges
 - **SOC Fundamentals — LetsDefend:** [View Badge](https://app.letsdefend.io/my-rewards/detail/b944c0e5-7584-4110-9cbd-dcd10107ab02)
