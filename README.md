@@ -35,15 +35,32 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <a href="https://github.com/ThorisoM-hub">
-    <img height="180" src="https://github-stats-extended.vercel.app/api?username=ThorisoM-hub&theme=tokyonight&hide_border=true&show_icons=true" alt="ThorisoM-hub GitHub Stats"/>
-  </a>
-  <a href="https://github.com/ThorisoM-hub">
-    <img height="180" src="https://streak-stats.demolab.com?user=ThorisoM-hub&theme=tokyonight&hide_border=true" alt="ThorisoM-hub GitHub Streak"/>
-  </a>
-</p>
+<div align="center">
 
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ThorisoM-hub">
+        <img
+          height="190"
+          src="https://github-stats-extended.vercel.app/api?username=ThorisoM-hub&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9&ring_color=00d9ff"
+          alt="ThorisoM-hub GitHub Stats"
+        />
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://github.com/ThorisoM-hub">
+        <img
+          height="190"
+          src="https://streak-stats.demolab.com?user=ThorisoM-hub&hide_border=true&background=0d1117&stroke=30363d&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff"
+          alt="ThorisoM-hub GitHub Streak"
+        />
+      </a>
+    </td>
+  </tr>
+</table>
+
+</div>
 ---
 ## 🎓 Education
 - **National Diploma in Financial Information Systems (FIS)** — Tshwane University of Technology (TUT)
@@ -65,7 +82,7 @@
 - **FIS30BT (Financial Information Systems IIIB):** ICT project management — lifecycle, risk, time, cost, scope, Gantt/PERT scheduling, and risk analysis.
 - **SFW20AT (Software Skills IIA):** Oracle &amp; SQL — queries, joins, subqueries, views, tables, and database object maintenance.
 - **SFW20BT (Software Skills IIB):** Oracle PL/SQL — stored procedures, functions, and maintainable database program units.
-- **FAC31BT / MGA30AT / MGA30BT:** Financial statement analysis, Companies Act reporting, management accounting, budgeting, and cost-volume-profit analysis.
+
 
 <br>
 
