@@ -46,6 +46,41 @@
 - **Languages:** English • Setswana
 
 <details>
+<summary><b>Relevant Coursework — TUT Prospectus (Pages 3 &amp; 5)</b></summary>
+<br>
+
+**Years 1–2 (Page 5)**
+- **FIS11AT (Financial Information Systems IA):** Computer hardware, peripherals, applications, system software, and data communication.
+- **FIS11BT (Financial Information Systems IB):** System development, data management, MIS, ethics, privacy/security, and binary logic.
+- **FIS21AT (Financial Information Systems IIA):** Systems analysis, IT project planning, documentation, and modeling.
+- **FIS21BT (Financial Information Systems IIB):** Systems design, implementation, support, security phases, and programming integration.
+- **SFW10AT &amp; SFW10BT (Software Skills IA/IB):** Programming logic, testing/debugging, file handling, algorithms, and UI design.
+
+**Year 3 &amp; Database Modules (Page 3)**
+- **FIS30AT (Financial Information Systems IIIA):** Object-oriented analysis &amp; design, UML 2.0 modeling, and Unified Process Life Cycle (UPLC).
+- **FIS30BT (Financial Information Systems IIIB):** ICT project management — lifecycle, risk, time, cost, scope, Gantt/PERT scheduling, and risk analysis.
+- **SFW20AT (Software Skills IIA):** Oracle &amp; SQL — queries, joins, subqueries, views, tables, and database object maintenance.
+- **SFW20BT (Software Skills IIB):** Oracle PL/SQL — stored procedures, functions, and maintainable database program units.
+- **FAC31BT / MGA30AT / MGA30BT:** Financial statement analysis, Companies Act reporting, management accounting, budgeting, and cost-volume-profit analysis.
+
+<details>
+<summary>View Prospectus Page 5 Image</summary>
+<br>
+<img src="https://github.com/ThorisoM-hub/ThorisoM-hub/blob/main/Gemini_Generated_Image_c100b04249bd3e6f.jpeg" width="600" alt="TUT Prospectus Page 5"/>
+</details>
+
+<details>
+<summary>View Prospectus Page 3 Image (Upload <code>tut-fis-page3.png</code>)</summary>
+<br>
+<img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/tut-fis-page3.png" width="600" alt="TUT Prospectus Page 3"/>
+</details>
+</details>
+
+## 🎓 Education
+- **National Diploma in Financial Information Systems (FIS)** — Tshwane University of Technology (TUT)
+- **Languages:** English • Setswana
+
+<details>
 <summary><b>Relevant Coursework — TUT Prospectus (Page 5)</b></summary>
 <br>
 
@@ -55,7 +90,7 @@
 - **FIS21BT (Financial Information Systems IIB):** Systems design, implementation, support, security phases, and programming integration.
 - **SFW10AT & SFW10BT (Software Skills IA/IB):** Programming logic, testing/debugging, file handling, algorithms, and UI design.
 
-<img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/tut-fis-modules.png" width="600" alt="Relevant Coursework — TUT Prospectus Page 5"/>
+<img src="" width="600" alt="Relevant Coursework — TUT Prospectus Page 5"/>
 </details>
 ## 🎓 Education, Certifications & Trainings
 
