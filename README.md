@@ -37,13 +37,8 @@
 
 <p align="center">
   <a href="https://github.com/ThorisoM-hub">
-    <img height="180" src="https://ghstats.dev/api/card?username=ThorisoM-hub&theme=tokyonight&hide_border=true" alt="ThorisoM-hub GitHub Stats"/>
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=ThorisoM-hub&theme=tokyonight&hide_border=true&show_icons=true" alt="ThorisoM-hub GitHub Stats"/>
   </a>
-  <a href="https://github.com/ThorisoM-hub">
-    <img height="180" src="https://streak-stats.demolab.com?user=ThorisoM-hub&theme=tokyonight&hide_border=true" alt="ThorisoM-hub GitHub Streak"/>
-  </a>
-</p>
-<p align="center">
   <a href="https://github.com/ThorisoM-hub">
     <img height="180" src="https://streak-stats.demolab.com?user=ThorisoM-hub&theme=tokyonight&hide_border=true" alt="ThorisoM-hub GitHub Streak"/>
   </a>
@@ -88,6 +83,13 @@
 
 </details>
 
+### 📃 Certifications
+<p align="left">
+  <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/KL9AE5IXDLRB">
+    <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/refs/heads/main/IMG_0734.png" width="110" alt="Google Cybersecurity Certificate"/>
+  </a>
+  <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/IMG_0716.png" width="110" alt="Certification In Progress"/>
+</p>
 
 
 ### 🏋️‍♂️ Trainings & Badges
