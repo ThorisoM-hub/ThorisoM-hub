@@ -62,7 +62,9 @@
 
 </div>
 ---
+
 ## 🎓 Education
+
 - **National Diploma in Financial Information Systems (FIS)** — Tshwane University of Technology (TUT)
 - **Languages:** English • Setswana
 
@@ -112,6 +114,7 @@
     <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/b7bea425-0638-46a6-a11a-45b68b150608.png" width="110" alt="CompTIA Security+ In Progress"/>
   </a>
 </p>
+
 
 - **Google Cybersecurity Certificate:** Completed
 - **CompTIA Network+ (`N10-009`):** In Progress (Target: March 2027)
