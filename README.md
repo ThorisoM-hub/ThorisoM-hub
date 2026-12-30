@@ -32,8 +32,17 @@
 > *"Cybersecurity is not just about defense, but also about understanding the ever-evolving landscape of threats and staying ahead."*
 
 ---
+
 ## 📊 GitHub Stats
 
+<p align="center">
+  <a href="https://github.com/ThorisoM-hub">
+    <img height="180" src="https://ghstats.dev/api/card?username=ThorisoM-hub&theme=tokyonight&hide_border=true" alt="ThorisoM-hub GitHub Stats"/>
+  </a>
+  <a href="https://github.com/ThorisoM-hub">
+    <img height="180" src="https://streak-stats.demolab.com?user=ThorisoM-hub&theme=tokyonight&hide_border=true" alt="ThorisoM-hub GitHub Streak"/>
+  </a>
+</p>
 <p align="center">
   <a href="https://github.com/ThorisoM-hub">
     <img height="180" src="https://streak-stats.demolab.com?user=ThorisoM-hub&theme=tokyonight&hide_border=true" alt="ThorisoM-hub GitHub Streak"/>
