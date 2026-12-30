@@ -91,6 +91,9 @@
   <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/IMG_0716.png" width="110" alt="Certification In Progress"/>
 </p>
 
+  </a>
+  <img src=""/>
+</p>
 
 ### 🏋️‍♂️ Trainings & Badges
 - **SOC Fundamentals — LetsDefend:** [View Badge](https://app.letsdefend.io/my-rewards/detail/b944c0e5-7584-4110-9cbd-dcd10107ab02)
