@@ -29,7 +29,6 @@
   <img src="https://img.shields.io/badge/Threat_Intel-2E7D32?style=for-the-badge&logo=thehive&logoColor=white" alt="Threat Intel"/>
 </p>
 
-> *"Cybersecurity is not just about defense, but also about understanding the ever-evolving landscape of threats and staying ahead."*
 
 ---
 
