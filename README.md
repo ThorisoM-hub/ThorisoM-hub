@@ -67,7 +67,6 @@
 ## 🎓 Education
 
 - **National Diploma in Financial Information Systems (FIS)** — Tshwane University of Technology (TUT)
-- **Languages:** English • Setswana
 
 <details>
 <summary><b>Relevant Coursework — TUT Prospectus (Pages 3 &amp; 5)</b></summary>
@@ -141,43 +140,55 @@
 ## 🖥️ IT Infrastructure & Desktop Support
 Designing, deploying, securing, and supporting enterprise Windows environments, hardware, virtualization, and IT infrastructure.
 
-- 🛡️ **[Custom PC Build & OS Harderning Project](https://github.com/ThorisoM-hub/Secure-workstation-Build)**  
-  Investigated hardware-level bottlenecks of a Celeron-based system and used SDLC and Systems Engineering methodologies to architect a hardened Ryzen workstation with TPM 2.0, Secure Boot, BitLocker, VPN Kill Switch, Windows Defender Firewall hardening, and virtualization for IAM, SOC, and Vulnerability Management labs.  
-  *Tech:* `Windows 11 Pro` • `BitLocker` • `TPM 2.0` • `Secure Boot` • `VMware` • `VirtualBox` • `Sysmon` • `NextDNS`
-- 🖨️ **[Printer Troubleshooting & Network Printing Lab](https://github.com/ThorisoM-hub/printer-troubleshooting-network-printing-lab)**
-  Hands-on IT Support and Desktop Support lab simulating real-world Windows 11 printing, driver, spooler, and network connectivity incidents on a Canon PIXMA multifunction setup. Built to demonstrate structured root-cause isolation, least-privilege sharing permissions,   and repeatable runbook documentation.
-  
+- 🛡️ **[Custom PC Build & OS Hardening Project](https://github.com/ThorisoM-hub/Secure-workstation-Build)**  
+  Custom Ryzen PC build and Windows 11 Pro hardening project using SDLC: IAM least privilege, TPM 2.0, Secure Boot, BitLocker, firewall hardening, Sysmon monitoring, and a multi-VM lab for IT support and cybersecurity.  
+  *Skills:* `Windows 11 Pro` • `BitLocker` • `TPM 2.0` • `Secure Boot` • `VMware` • `VirtualBox` • `Sysmon` • `NextDNS`
+- 🖨️ **[Printer Troubleshooting & Network Printing Lab](https://github.com/ThorisoM-hub/printer-troubleshooting-network-printing-lab)**  
+  Hands-on IT Support and Desktop Support lab simulating real-world Windows 11 printing, driver, spooler, and network connectivity incidents on a Canon PIXMA multifunction setup. Built to demonstrate structured root-cause isolation, least-privilege sharing permissions, and repeatable runbook documentation.  
+  *Skills:* `Windows 11` • `Print Spooler` • `DHCP` • `TCP/IP` • `ICMP/Ping` • `Driver Management` • `PoLP`
+
 ## 🌐 Networking & Network Security
 Designing segmented enterprise networks using Cisco technologies and defense-in-depth controls.
 
 - 🌐 **[Enterprise Network Security Architecture (Cisco Packet Tracer)](https://github.com/ThorisoM-hub/enterprise-network-security-architecture)**  
-  Multi-department topology featuring VLAN segmentation, Router-on-a-Stick inter-VLAN routing, ACLs, DHCP, NAT/PAT, OSPF, IPsec Site-to-Site VPN, SSH management, and RBAC.
+  Multi-department topology featuring VLAN segmentation, Router-on-a-Stick inter-VLAN routing, ACLs, DHCP, NAT/PAT, OSPF, IPsec Site-to-Site VPN, SSH management, and RBAC.  
+  *Skills:* `Cisco Packet Tracer` • `VLANs` • `ACLs` • `OSPF` • `NAT/PAT` • `IPsec VPN` • `SSH` • `RBAC`
 - 🖧 **[Cisco Networking Basics: Creating a LAN](https://github.com/ThorisoM-hub/Cisco-Networking-Basics-Creating-a-LAN---Cisco-Packet-Tracer)**  
-  IPv4 addressing, DHCP/static assignment, connectivity verification (`ping`, `ipconfig`, `tracert`), and router/switch/PC/printer troubleshooting.
+  IPv4 addressing, DHCP/static assignment, connectivity verification (`ping`, `ipconfig`, `tracert`), and router/switch/PC/printer troubleshooting.  
+  *Skills:* `IPv4` • `DHCP` • `LAN Troubleshooting` • `ping` • `ipconfig` • `tracert`
 - 📡 **[Network Traffic Analysis with Wireshark](https://github.com/ThorisoM-hub/Network-Traffic-Analysis-Wireshark/blob/main/README.md)**  
-  Packet capture inspection, TCP/IP protocol analysis, and detection workflows.
+  Packet capture inspection, TCP/IP protocol analysis, and detection workflows.  
+  *Skills:* `Wireshark` • `TCP/IP` • `Packet Analysis` • `Traffic Inspection`
 - 🔍 **[Nmap Network Scanning](https://github.com/ThorisoM-hub/nmap-network-scanning)**  
-  Host discovery, SYN scanning, service detection, and port enumeration on Kali Linux.
+  Host discovery, SYN scanning, service detection, and port enumeration on Kali Linux.  
+  *Skills:* `Nmap` • `Kali Linux` • `Port Enumeration` • `Service Detection`
 
 ## 🔐 Identity & Access Management (IAM)
 - 🏢 **[Active Directory & IAM Lifecycle Lab](https://github.com/ThorisoM-hub/-Active-Directory-Home-Lab-Using-PowerShell/blob/main/README.md)**  
-  Bulk user provisioning via PowerShell, JML lifecycle simulation, GPO endpoint hardening (USB blocks, password policies, screen locks), RBAC/PoLP, and Jira ITSM SLA workflows.
+  Bulk user provisioning via PowerShell, JML lifecycle simulation, GPO endpoint hardening (USB blocks, password policies, screen locks), RBAC/PoLP, and Jira ITSM SLA workflows.  
+  *Skills:* `Active Directory` • `PowerShell` • `GPO` • `RBAC` • `PoLP` • `JML` • `Jira ITSM`
 - 🔐 **[THM Active Directory Basics Lab](https://github.com/ThorisoM-hub/THM-active-directory-basics-lab)**  
-  `THM.local` OU management, ADUC/PowerShell delegation, password resets, and least-privilege enforcement.
+  `THM.local` OU management, ADUC/PowerShell delegation, password resets, and least-privilege enforcement.  
+  *Skills:* `AD DS` • `ADUC` • `OUs` • `Delegation` • `PowerShell`
 
 ## 🛡️ Security Operations (SOC)
 - 📊 **[WAF-SIEM Integration](https://github.com/ThorisoM-hub/WAF-SIEM-Integration)**  
-  ModSecurity WAF integrated with Splunk SIEM to detect and validate SQLi and XSS attack telemetry.
+  ModSecurity WAF integrated with Splunk SIEM to detect and validate SQLi and XSS attack telemetry.  
+  *Skills:* `Splunk SIEM` • `ModSecurity WAF` • `SQLi/XSS Detection` • `Log Analysis`
 - 📧 **[Phishing Mail Alert Investigation & Incident Response](https://github.com/ThorisoM-hub/phishing-mail-alert-investigation-of-malicious-file-attachment)**  
-  Playbook-driven containment, IOC extraction, and remediation documentation.
+  Playbook-driven containment, IOC extraction, and remediation documentation.  
+  *Skills:* `Phishing Analysis` • `Incident Response` • `IOC Extraction` • `Playbooks`
 - 🔍 **[Applying Filters to SQL Queries](https://github.com/ThorisoM-hub/sql-filtering-project)**  
-  Security log and access-record querying with SQL filtering operators.
+  Security log and access-record querying with SQL filtering operators.  
+  *Skills:* `SQL` • `Log Filtering` • `Access Auditing`
 
 ## 📉 Vulnerability Management & ⚙️ Security Engineering
 - 🔍 **[Automated Vulnerability Scanning & Reporting System](https://github.com/ThorisoM-hub/Automated-vuln-scanning/blob/main/README.md)**  
-  OpenVAS scanning, risk prioritization, CIS-aligned hardening, and remediation tracking.
+  OpenVAS scanning, risk prioritization, CIS-aligned hardening, and remediation tracking.  
+  *Skills:* `OpenVAS` • `Risk Prioritization` • `CIS Benchmarks` • `Remediation Tracking`
 - 🐍 **[Password Strength Checker (Python)](https://github.com/ThorisoM-hub/Password-strength-checker)**  
-  Input validation and password-policy evaluation utility.
+  Input validation and password-policy evaluation utility.  
+  *Skills:* `Python` • `Input Validation` • `Password Policies`
 
 ### Google Cybersecurity Professional Certificate — Portfolio Artifacts
 - Drafting a Professional Statement • Conducting a Security Audit • Analyzing Network Structure & Security • Linux File Permissions • [Applying Filters to SQL Queries](https://github.com/ThorisoM-hub/sql-filtering-project) • Identifying Small Business Vulnerabilities • Incident Handler's Journal • Python File Algorithm
@@ -249,10 +260,7 @@ Designing segmented enterprise networks using Cisco technologies and defense-in-
 
 ## 📬 Contact & Location
 
-- **Location:** Pretoria / Soshanguve, Gauteng, South Africa (Open to IT & Cybersecurity internships — office, hybrid, or relocation-ready as roles progress)
+- **Location:** Pretoria, Gauteng, South Africa (Open to IT & Cybersecurity internships — office, hybrid, or relocation-ready as roles progress)
 - **Email:** `thorisomaditse@gmail.com`
 - **LinkedIn:** [Thoriso Maditse](https://www.linkedin.com/in/thorisomaditse) • **YouTube:** [@TM_Tech_Labs](http://www.youtube.com/@TM_Tech_Labs)
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/2F0FF9DF-6BB5-4BE0-8113-7FDC6C50901A.png" width="160" alt="Thoriso stylized avatar"/>
-</p>
