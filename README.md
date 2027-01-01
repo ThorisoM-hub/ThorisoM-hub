@@ -70,19 +70,21 @@
 <details>
 <summary><b>Relevant Coursework — TUT Prospectus (Pages 3 &amp; 5)</b></summary>
 <br>
-
+  
 **Years 1–2 (Page 5)**
 - **FIS11AT (Financial Information Systems IA):** Computer hardware, peripherals, applications, system software, and data communication.
 - **FIS11BT (Financial Information Systems IB):** System development, data management, MIS, ethics, privacy/security, and binary logic.
 - **FIS21AT (Financial Information Systems IIA):** Systems analysis, IT project planning, documentation, and modeling.
 - **FIS21BT (Financial Information Systems IIB):** Systems design, implementation, support, security phases, and programming integration.
-- **SFW10AT &amp; SFW10BT (Software Skills IA/IB):** Programming logic, testing/debugging, file handling, algorithms, and UI design.
+- **SFW10AT & SFW10BT (Software Skills IA/IB):** Programming logic, testing/debugging, file handling, algorithms, and UI design.
+- **AUD20AT & AUD20BT (Auditing IIA/IIB):** External and internal auditing fundamentals, internal controls, audit processes, and Segregation of Duties (SoD).
 
-**Year 3 &amp; Database Modules (Page 3)**
-- **FIS30AT (Financial Information Systems IIIA):** Object-oriented analysis &amp; design, UML 2.0 modeling, and Unified Process Life Cycle (UPLC).
+**Year 3 & Database Modules (Page 3)**
+- **FIS30AT (Financial Information Systems IIIA):** Object-oriented analysis & design, UML 2.0 modeling, and Unified Process Life Cycle (UPLC).
 - **FIS30BT (Financial Information Systems IIIB):** ICT project management — lifecycle, risk, time, cost, scope, Gantt/PERT scheduling, and risk analysis.
-- **SFW20AT (Software Skills IIA):** Oracle &amp; SQL — queries, joins, subqueries, views, tables, and database object maintenance.
+- **SFW20AT (Software Skills IIA):** Oracle & SQL — queries, joins, subqueries, views, tables, and database object maintenance.
 - **SFW20BT (Software Skills IIB):** Oracle PL/SQL — stored procedures, functions, and maintainable database program units.
+
 
 <br>
 
