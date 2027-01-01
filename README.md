@@ -69,7 +69,7 @@
 - **National Diploma in Financial Information Systems (FIS)** — Tshwane University of Technology (TUT)
 - **Languages:** English • Setswana
 
-<details open>
+<details>
 <summary><b>Relevant Coursework — TUT Prospectus (Pages 3 &amp; 5)</b></summary>
 <br>
 
@@ -86,7 +86,6 @@
 - **SFW20AT (Software Skills IIA):** Oracle &amp; SQL — queries, joins, subqueries, views, tables, and database object maintenance.
 - **SFW20BT (Software Skills IIB):** Oracle PL/SQL — stored procedures, functions, and maintainable database program units.
 
-
 <br>
 
 ### 📄 Official Coursework Documents (TUT Prospectus)
@@ -101,12 +100,17 @@
   <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/Gemini_Generated_Image_7911beb1d0ef6dc4.jpeg" width="700" alt="TUT Prospectus Page 3 — Year 3 &amp; Database Modules" style="border: 1px solid #ddd; border-radius: 6px;"/>
 </p>
 
+</details>
+
+---
+
 ### 🏅 Certifications
+
 - **Google Cybersecurity Professional Certificate** — Coursera / Google ([Certificate Link](https://www.coursera.org/account/accomplishments/specialization/certificate/KL9AE5IXDLRB))
 
 <p align="left">
   <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/KL9AE5IXDLRB">
-    <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/refs/heads/main/IMG_0734.png" width="110" alt="Google Cybersecurity Certificate"/>
+    <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/IMG_0734.png" width="110" alt="Google Cybersecurity Certificate"/>
   </a>
   <a href="https://www.comptia.org/certifications/network">
     <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/IMG_0716.png" width="110" alt="CompTIA Network+ In Progress"/>
@@ -116,12 +120,14 @@
   </a>
 </p>
 
-
 - **Google Cybersecurity Certificate:** Completed
 - **CompTIA Network+ (`N10-009`):** In Progress (Target: March 2027)
 - **CompTIA Security+:** In Progress (Target: May–June 2027)
 
+---
+
 ### 🏋️‍♂️ Trainings & Badges
+
 - **Introduction to Splunk:** [View Cert](https://www.linkedin.com/in/thoriso-maditse-01ab84220/details/certifications/)
 - **Cisco Networking Basics — Cisco NetAcad:** [View Badge](https://www.credly.com/badges/ffe6691f-fe40-47e1-87f5-f40d5cbc7c82/linked_in_profile)
 - **SOC Fundamentals — LetsDefend:** [View Badge](https://app.letsdefend.io/my-rewards/detail/b944c0e5-7584-4110-9cbd-dcd10107ab02)
@@ -138,8 +144,6 @@ Designing, deploying, securing, and supporting enterprise Windows environments, 
 - 🛡️ **[Secure Workstation Engineering & Hardware-Hardened Lab](https://github.com/ThorisoM-hub/Secure-workstation-Build)**  
   Investigated hardware-level bottlenecks of a Celeron-based system and used SDLC and Systems Engineering methodologies to architect a hardened Ryzen workstation with TPM 2.0, Secure Boot, BitLocker, VPN Kill Switch, Windows Defender Firewall hardening, and virtualization for IAM, SOC, and Vulnerability Management labs.  
   *Tech:* `Windows 11 Pro` • `BitLocker` • `TPM 2.0` • `Secure Boot` • `VMware` • `VirtualBox` • `Sysmon` • `NextDNS`
-- 🏢 **Active Directory Home Lab with PowerShell**
-- 🔐 **THM Active Directory Basics Lab**
 - 🖨️ **[Printer Troubleshooting & Network Printing Lab](https://github.com/ThorisoM-hub/printer-troubleshooting-network-printing-lab)**
 
 ## 🌐 Networking & Network Security
@@ -181,9 +185,9 @@ Designing segmented enterprise networks using Cisco technologies and defense-in-
 
 ## 📺 Featured Video Walkthroughs
 
-| Nmap Network Scanning | Cisco Networking Basics | Phishing Mail Alert Investigation |
-| :---: | :---: | :---: |
-| [![NMAP Network Scanning](https://img.youtube.com/vi/BNfdUqlKXQ4/hqdefault.jpg)](https://www.youtube.com/watch?v=BNfdUqlKXQ4) |[![Phishing Mail Alert Investigation](https://img.youtube.com/vi/erbS2OB38ww/hqdefault.jpg)](https://www.youtube.com/watch?v=erbS2OB38ww) |
+| Nmap Network Scanning | Phishing Mail Alert Investigation |
+| :---: | :---: |
+| [![NMAP Network Scanning](https://img.youtube.com/vi/BNfdUqlKXQ4/hqdefault.jpg)](https://www.youtube.com/watch?v=BNfdUqlKXQ4) | [![Phishing Mail Alert Investigation](https://img.youtube.com/vi/erbS2OB38ww/hqdefault.jpg)](https://www.youtube.com/watch?v=erbS2OB38ww) |
 
 ---
 
@@ -240,6 +244,14 @@ Designing segmented enterprise networks using Cisco technologies and defense-in-
 - **Platforms:** Cisco NetAcad • Coursera • LetsDefend • TryHackMe • GitHub • CompTIA
 - **Target Roles:** IT & Cybersecurity Intern • Tier 1 SOC Analyst • IAM Analyst • Vulnerability Management Analyst • Associate Security Engineer • IT / Desktop Support • Systems Administrator
 
-<p align="right">
+---
+
+## 📬 Contact & Location
+
+- **Location:** Pretoria / Soshanguve, Gauteng, South Africa (Open to IT & Cybersecurity internships — office, hybrid, or relocation-ready as roles progress)
+- **Email:** `thorisomaditse@gmail.com`
+- **LinkedIn:** [Thoriso Maditse](https://www.linkedin.com/in/thorisomaditse) • **YouTube:** [@TM_Tech_Labs](http://www.youtube.com/@TM_Tech_Labs)
+
+<p align="left">
   <img src="https://raw.githubusercontent.com/ThorisoM-hub/ThorisoM-hub/main/2F0FF9DF-6BB5-4BE0-8113-7FDC6C50901A.png" width="160" alt="Thoriso stylized avatar"/>
 </p>
