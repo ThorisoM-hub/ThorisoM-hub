@@ -141,7 +141,7 @@
 ## 🖥️ IT Infrastructure & Desktop Support
 Designing, deploying, securing, and supporting enterprise Windows environments, hardware, virtualization, and IT infrastructure.
 
-- 🛡️ **[Secure Workstation Engineering & Hardware-Hardened Lab](https://github.com/ThorisoM-hub/Secure-workstation-Build)**  
+- 🛡️ **[Custom PC Build & OS Harderning Project](https://github.com/ThorisoM-hub/Secure-workstation-Build)**  
   Investigated hardware-level bottlenecks of a Celeron-based system and used SDLC and Systems Engineering methodologies to architect a hardened Ryzen workstation with TPM 2.0, Secure Boot, BitLocker, VPN Kill Switch, Windows Defender Firewall hardening, and virtualization for IAM, SOC, and Vulnerability Management labs.  
   *Tech:* `Windows 11 Pro` • `BitLocker` • `TPM 2.0` • `Secure Boot` • `VMware` • `VirtualBox` • `Sysmon` • `NextDNS`
 - 🖨️ **[Printer Troubleshooting & Network Printing Lab](https://github.com/ThorisoM-hub/printer-troubleshooting-network-printing-lab)**
