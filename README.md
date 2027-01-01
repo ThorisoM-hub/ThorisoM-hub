@@ -145,7 +145,8 @@ Designing, deploying, securing, and supporting enterprise Windows environments, 
   Investigated hardware-level bottlenecks of a Celeron-based system and used SDLC and Systems Engineering methodologies to architect a hardened Ryzen workstation with TPM 2.0, Secure Boot, BitLocker, VPN Kill Switch, Windows Defender Firewall hardening, and virtualization for IAM, SOC, and Vulnerability Management labs.  
   *Tech:* `Windows 11 Pro` • `BitLocker` • `TPM 2.0` • `Secure Boot` • `VMware` • `VirtualBox` • `Sysmon` • `NextDNS`
 - 🖨️ **[Printer Troubleshooting & Network Printing Lab](https://github.com/ThorisoM-hub/printer-troubleshooting-network-printing-lab)**
-
+  Hands-on IT Support and Desktop Support lab simulating real-world Windows 11 printing, driver, spooler, and network connectivity incidents on a Canon PIXMA multifunction setup. Built to demonstrate structured root-cause isolation, least-privilege sharing permissions,   and repeatable runbook documentation.
+  
 ## 🌐 Networking & Network Security
 Designing segmented enterprise networks using Cisco technologies and defense-in-depth controls.
 
