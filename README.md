@@ -61,6 +61,7 @@
 </table>
 
 </div>
+
 ---
 
 ## 🎓 Education
@@ -126,14 +127,6 @@
 - **SOC Fundamentals — LetsDefend:** [View Badge](https://app.letsdefend.io/my-rewards/detail/b944c0e5-7584-4110-9cbd-dcd10107ab02)
 - **Email Phishing Analysis — LetsDefend:** [View Badge](https://app.letsdefend.io/my-rewards/detail/d253c2bd-3742-4678-8ec6-35aa9cfbeaec)
 - **Malware Analysis Fundamentals — LetsDefend:** [View Badge](https://app.letsdefend.io/my-rewards/detail/8ddbd154deb743b0afe63298f883cf34)
-
-
-### 🏋️‍♂️ Trainings & Badges
-- **SOC Fundamentals — LetsDefend:** [View Badge](https://app.letsdefend.io/my-rewards/detail/b944c0e5-7584-4110-9cbd-dcd10107ab02)
-- **Email Phishing Analysis — LetsDefend:** [View Badge](https://app.letsdefend.io/my-rewards/detail/d253c2bd-3742-4678-8ec6-35aa9cfbeaec)
-- **Malware Analysis Fundamentals — LetsDefend:** [View Badge](https://app.letsdefend.io/my-rewards/detail/8ddbd154deb743b0afe63298f883cf34)
-- **Cisco Networking Basics — Cisco NetAcad:** [View Badge](https://www.credly.com/badges/ffe6691f-fe40-47e1-87f5-f40d5cbc7c82/linked_in_profile)
-- **Introduction to Splunk:** [View Cert](https://www.linkedin.com/in/thoriso-maditse-01ab84220/details/certifications/)
 
 ---
 
